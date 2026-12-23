@@ -1,0 +1,6 @@
+{
+  "name": "Linebook",
+  "description": "Personal contact directory for managing multiple labeled phone numbers per person with quick call, SMS, search, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
